@@ -1,0 +1,7 @@
+USE testDB;
+GO
+
+CREATE TABLE Courses (
+    CourseId INT IDENTITY PRIMARY KEY,
+    Name NVARCHAR(100) NOT NULL
+);
